@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-website",
+  "version": "0.0.1",
+  "description": "A professional programmer portfolio built with Vite, HTML, CSS, and JavaScript",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
