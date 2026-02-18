@@ -17,59 +17,200 @@
       <ul class="nav-links">
         <li><a href="#hero">Главная</a></li>
         <li><a href="#about">Обо мне</a></li>
+        <li><a href="#skills">Навыки</a></li>
         <li><a href="#projects">Проекты</a></li>
         <li><a href="#contact">Контакты</a></li>
       </ul>
     </nav>
   </header>
 
-  <section id="hero" class="hero container">
-    <h1>Привет, я Слава Кучумов</h1>
-    <p class="subtitle">Full‑stack разработчик | Создаю элегантные решения</p>
-    <a href="#contact" class="btn">Связаться со мной</a>
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Привет, я Слава Кучумов</h1>
+        <p class="subtitle">Senior Full‑stack разработчик</p>
+        <p class="hero-description">Создаю современные веб-приложения с отличным пользовательским опытом и чистым кодом.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">Мои работы</a>
+          <a href="#contact" class="btn btn-outline">Связаться</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Placeholder for profile photo -->
+        <div class="profile-placeholder">
+          <span>Фото</span>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="about" class="about container">
     <h2>Обо мне</h2>
-    <p>Я программист с опытом работы более 5 лет, специализируюсь на создании масштабируемых веб-приложений с использованием современного JavaScript, TypeScript и фреймворков, таких как React, Vue и Node.js. Мне нравится решать сложные задачи и превращать идеи в продукты, которые приносят удовольствие пользователям.</p>
+    <div class="about-content">
+      <div class="about-image">
+        <!-- Placeholder for professional photo -->
+        <div class="photo-placeholder">
+          <span>Ваше фото</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>Я программист с опытом работы более 5 лет, специализируюсь на создании масштабируемых веб-приложений с использованием современного JavaScript, TypeScript и фреймворков, таких как React, Vue и Node.js.</p>
+        <p>Мне нравится решать сложные задачи и превращать идеи в продукты, которые приносят реальную пользу пользователям.</p>
+        <p>В свободное время я участвую в open-source проектах и изучаю новые технологии для расширения своих навыков.</p>
+        <a href="#" class="btn">Скачать резюме</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills container">
+    <h2>Технические навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <ul>
+          <li>JavaScript/TypeScript</li>
+          <li>React/Vue</li>
+          <li>HTML/CSS/SASS</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <ul>
+          <li>Node.js</li>
+          <li>Express/NestJS</li>
+          <li>MongoDB/PostgreSQL</li>
+          <li>RESTful APIs</li>
+        </ul>
+      </div>
+      <div class="skill-category">
+        <h3>Другие навыки</h3>
+        <ul>
+          <li>Docker/Kubernetes</li>
+          <li>Git/CI-CD</li>
+          <li>AWS/Cloud Services</li>
+          <li>Agile Methodologies</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <section id="projects" class="projects container">
     <h2>Проекты</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>E-commerce платформа</h3>
-        <p>Полнофункциональный интернет-магазин с корзиной покупок и оплатой, созданный с помощью React и Node.js.</p>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-image">
+          <!-- Placeholder for project graphic -->
+          <div class="graphic-placeholder">
+            <span>Графика проекта</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>E-commerce платформа</h3>
+          <p>Полнофункциональный интернет-магазин с корзиной покупок и оплатой, созданный с помощью React и Node.js.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
       </article>
-      <article class="card">
-        <h3>Мобильное приложение для планирования</h3>
-        <p>Приложение с интуитивным интерфейсом для управления задачами и временем, использующее React Native.</p>
+      <article class="project-card">
+        <div class="project-image">
+          <!-- Placeholder for project graphic -->
+          <div class="graphic-placeholder">
+            <span>Графика проекта</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Мобильное приложение для планирования</h3>
+          <p>Приложение с интуитивным интерфейсом для управления задачами и временем, использующее React Native.</p>
+          <div class="project-tags">
+            <span class="tag">React Native</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Redux</span>
+          </div>
+        </div>
       </article>
-      <article class="card">
-        <h3>Библиотека для аналитики данных</h3>
-        <p>Open-source библиотека для обработки и визуализации данных, доступная через npm.</p>
+      <article class="project-card">
+        <div class="project-image">
+          <!-- Placeholder for project graphic -->
+          <div class="graphic-placeholder">
+            <span>Графика проекта</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Библиотека для аналитики данных</h3>
+          <p>Open-source библиотека для обработки и визуализации данных, доступная через npm.</p>
+          <div class="project-tags">
+            <span class="tag">D3.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Jest</span>
+          </div>
+        </div>
       </article>
+    </div>
+    <div class="text-center">
+      <a href="#" class="btn">Больше проектов</a>
     </div>
   </section>
 
   <section id="contact" class="contact container">
-    <h2>Контакты</h2>
-    <form id="contactForm" action="#" method="post">
-      <label for="name">Имя</label>
-      <input type="text" id="name" name="name" required />
-      
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required />
-      
-      <label for="message">Сообщение</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-      
-      <button type="submit" class="btn">Отправить</button>
-    </form>
+    <h2>Связаться со мной</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <p>Готов начать работу над вашим проектом или ответить на вопросы о моих услугах.</p>
+        <div class="contact-methods">
+          <div class="contact-item">
+            <strong>Email:</strong>
+            <span>your.email@example.com</span>
+          </div>
+          <div class="contact-item">
+            <strong>Телефон:</strong>
+            <span>+7 (XXX) XXX-XX-XX</span>
+          </div>
+          <div class="contact-social">
+            <strong>Социальные сети:</strong>
+            <div class="social-links">
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Telegram">Telegram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        
+        <button type="submit" class="btn">Отправить сообщение</button>
+      </form>
+    </div>
   </section>
 
-  <footer class="footer container">
-    <p>&copy; 2026 Слава Кучумов. Все права защищены.</p>
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-info">
+        <p>&copy; 2026 Слава Кучумов. Все права защищены.</p>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Telegram">Telegram</a>
+      </div>
+    </div>
   </footer>
 
   <script type="module" src="/src/main.js"></script>
