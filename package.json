@@ -1,7 +1,7 @@
 {
   "name": "portfolio-website",
   "version": "0.0.1",
-  "description": "A professional programmer portfolio built with Vite, HTML, CSS, and JavaScript",
+  "description": "Профессиональное портфолио программиста, созданное с помощью Vite, HTML, CSS и JavaScript",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

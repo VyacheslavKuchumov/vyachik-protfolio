@@ -1,4 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // Smooth scrolling for navigation links
   const navLinks = document.querySelectorAll('.nav-links a');
   navLinks.forEach(link => {
     link.addEventListener('click', (e) => {
@@ -10,13 +11,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Form submission handling
   const form = document.getElementById('contactForm');
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    alert('Thank you for your message! I will get back to you soon.');
+    // In a real implementation, you would send the form data to a server here
+    alert('Спасибо за ваше сообщение! Я свяжусь с вами в ближайшее время.');
     form.reset();
   });
 
+  // Header scroll effect
   const header = document.getElementById('header');
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {

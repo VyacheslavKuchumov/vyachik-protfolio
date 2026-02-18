@@ -1,26 +1,26 @@
-# Portfolio Website
+# Портфолио Славы Кучумова
 
-A lightweight, responsive portfolio built with Vite, HTML, CSS, and JavaScript. It showcases a professional layout with sections for hero, about, projects, and contact.
+Легкий, адаптивный портфолио сайт, созданный с помощью Vite, HTML, CSS и JavaScript. Демонстрирует профессиональный дизайн с разделами: главная, обо мне, проекты и контакты.
 
-## Prerequisites
+## Требования
 - Node.js >= 18
 
-## Setup
+## Установка
 ```bash
 npm install
 npm run dev
 ```
-The site will be available at `http://localhost:5173`.
+Сайт будет доступен по адресу `http://localhost:5173`.
 
-## Build
+## Сборка
 ```bash
 npm run build
 npm run preview
 ```
 
-## Customization
-- Update the content in `index.html`.
-- Add or modify styles in `src/style.css`.
-- Add interactivity in `src/main.js`.
+## Настройка
+- Обновите содержимое в `index.html`.
+- Добавьте или измените стили в `src/style.css`.
+- Добавьте интерактивность в `src/main.js`.
 
-Happy coding!
+Удачного кодирования!
